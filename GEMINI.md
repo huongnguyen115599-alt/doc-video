@@ -2,7 +2,7 @@
 
 Khi người dùng gửi link video và bạn có môi trường chạy lệnh:
 
-1. Cài bản nhẹ: `pip install -U yt-dlp imageio-ffmpeg pillow`
+1. Cài bản nhẹ: `pip install -U yt-dlp imageio-ffmpeg pillow` (không có quyền thì thêm `--user`)
 2. Chạy trong thư mục repo: `python doc_video.py --in "LINK"`
 3. Đọc phần in ra, hoặc `ket-qua/<id>/noi-dung.md`.
 4. Mở xem từng ảnh `ket-qua/<id>/khung-hinh-*.jpg`. Mỗi ô có mốc giờ ở góc, ghép với lời thoại theo mốc giờ.

@@ -136,6 +136,9 @@ def lay_tu_link(link, tam, can_hinh, ep_whisper):
         "format": "b[vcodec^=h264][height<=1280]/b[vcodec^=avc][height<=1280]/b[height<=1280]/b/ba",
         "outtmpl": str(tam / "video.%(ext)s"),
     }
+    if sys.platform != "win32":
+        # Máy ảo của Gemini đi qua proxy riêng, phải dùng chứng chỉ của hệ thống thay cho certifi
+        tuy_chon["compat_opts"] = {"no-certifi"}
     with yt_dlp.YoutubeDL(tuy_chon) as ydl:
         # process=False: vẫn đọc được caption/phụ đề cả khi không tải được hình
         info = ydl.extract_info(link, download=False, process=False)
