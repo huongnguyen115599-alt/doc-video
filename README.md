@@ -23,7 +23,7 @@ Cần Windows và Python 3.10 trở lên.
 2. Bấm **+ > Upload files**, chọn 2 file `doc_video.py` và `GEMINI.md`.
 3. Nhắn: `Làm theo GEMINI.md, dùng Computer chạy doc_video.py để đọc video này: (link)`
 
-Đã thử ngày 15/12/2026, chạy được với link TikTok. Muốn dùng **Import code** bằng link repo thì repo phải công khai hoặc Gemini phải được nối với GitHub.
+Đã thử ngày 15/12/2026, Gemini đọc được caption và lời thoại TikTok. Phần hình thì TikTok không trả về cho máy chủ của Google, cần hình thì dùng cách 1 rồi gửi ảnh cho Gemini. Muốn dùng **Import code** bằng link repo thì repo phải công khai hoặc Gemini phải được nối với GitHub.
 
 ## Khi không lấy được hình
 
